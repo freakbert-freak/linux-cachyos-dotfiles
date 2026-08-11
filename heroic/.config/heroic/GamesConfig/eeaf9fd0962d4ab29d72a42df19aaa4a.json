@@ -1,0 +1,56 @@
+{
+  "eeaf9fd0962d4ab29d72a42df19aaa4a": {
+    "autoInstallDxvk": true,
+    "autoInstallDxvkNvapi": true,
+    "autoInstallVkd3d": true,
+    "preferSystemLibs": false,
+    "enableEsync": false,
+    "enableMsync": false,
+    "enableFsync": false,
+    "enableWineWayland": false,
+    "enableHDR": false,
+    "enableWoW64": false,
+    "nvidiaPrime": false,
+    "enviromentOptions": [
+      {
+        "key": "PROTON_ENABLE_WAYLAND",
+        "value": "1"
+      }
+    ],
+    "wrapperOptions": [],
+    "showFps": false,
+    "useGameMode": false,
+    "battlEyeRuntime": false,
+    "eacRuntime": false,
+    "language": "",
+    "beforeLaunchScriptPath": "",
+    "afterLaunchScriptPath": "",
+    "gamescope": {
+      "enableUpscaling": false,
+      "enableLimiter": false,
+      "enableForceGrabCursor": false,
+      "windowType": "fullscreen",
+      "gameWidth": "",
+      "gameHeight": "",
+      "upscaleHeight": "",
+      "upscaleWidth": "",
+      "upscaleMethod": "fsr",
+      "fpsLimiter": "",
+      "fpsLimiterNoFocus": "",
+      "additionalOptions": ""
+    },
+    "verboseLogs": false,
+    "advertiseAvxForRosetta": false,
+    "enableQuickSavesMenu": false,
+    "wineVersion": {
+      "bin": "/home/albert/.local/share/Steam/compatibilitytools.d/Proton-GE Latest/proton",
+      "name": "Proton-GE Latest",
+      "type": "proton"
+    },
+    "winePrefix": "/mnt/hdd/Games/RoboBeat",
+    "disableUMU": false,
+    "wineCrossoverBottle": ""
+  },
+  "version": "v0",
+  "explicit": true
+}

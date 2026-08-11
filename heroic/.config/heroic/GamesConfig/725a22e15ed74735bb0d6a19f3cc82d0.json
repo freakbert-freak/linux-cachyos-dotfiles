@@ -1,0 +1,39 @@
+{
+  "725a22e15ed74735bb0d6a19f3cc82d0": {
+    "autoInstallDxvk": true,
+    "autoInstallDxvkNvapi": true,
+    "autoInstallVkd3d": true,
+    "preferSystemLibs": false,
+    "enableEsync": true,
+    "enableMsync": false,
+    "enableFsync": true,
+    "enableWineWayland": false,
+    "enableHDR": false,
+    "enableWoW64": false,
+    "enableDXVKFpsLimit": false,
+    "launcherArgs": "--launcher-skip",
+    "nvidiaPrime": false,
+    "enviromentOptions": [],
+    "wrapperOptions": [],
+    "savesPath": "/mnt/ssd/GAMES/witcher 3/pfx/drive_c/users/steamuser/Documents/The Witcher 3/gamesaves",
+    "showFps": false,
+    "useGameMode": false,
+    "battlEyeRuntime": true,
+    "eacRuntime": true,
+    "language": "",
+    "beforeLaunchScriptPath": "",
+    "afterLaunchScriptPath": "",
+    "verboseLogs": false,
+    "advertiseAvxForRosetta": false,
+    "enableQuickSavesMenu": false,
+    "wineVersion": {
+      "bin": "/home/albert/.local/share/Steam/compatibilitytools.d/Proton-GE Latest/proton",
+      "name": "Proton-GE Latest",
+      "type": "proton"
+    },
+    "winePrefix": "/mnt/ssd/GAMES/witcher 3",
+    "wineCrossoverBottle": ""
+  },
+  "version": "v0",
+  "explicit": true
+}

@@ -1,0 +1,28 @@
+#!/bin/sh
+
+THEME="$1"
+
+if [ -z "$THEME" ]; then
+    echo "Usage: cursor-theme <nama_tema>"
+    exit 1
+fi
+
+mkdir -p ~/.local/share/icons/default
+
+cat > ~/.local/share/icons/default/index.theme <<EOF
+[Icon Theme]
+Inherits=$THEME
+EOF
+
+mkdir -p ~/.config/environment.d
+
+grep -v "^XCURSOR_THEME=" ~/.config/environment.d/envvars.conf 2>/dev/null > /tmp/envvars.$$
+
+echo "XCURSOR_THEME=$THEME" >> /tmp/envvars.$$
+
+mv /tmp/envvars.$$ ~/.config/environment.d/envvars.conf
+
+systemctl --user import-environment XCURSOR_THEME
+
+echo "Cursor diubah menjadi: $THEME"
+echo "Logout/Login atau reboot untuk menerapkan."
