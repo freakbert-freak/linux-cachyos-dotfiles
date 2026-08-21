@@ -168,6 +168,7 @@ layout {
         // - CSS-like notation: "rgb(255, 127, 0)", rgba(), hsl() and a few others.
 
         // Color of the ring on the active monitor.
+		// ini perwarnaan di active window sekarang ini warna biru
         active-color "#7fc8ff"
 
         // Color of the ring on inactive monitors.
